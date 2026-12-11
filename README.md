@@ -63,10 +63,10 @@ flowchart TD
 | Not yet recruiting | 922 |
 | Enrolling by invitation | 487 |
 | Trials in recruitment-related statuses | 3,639 |
-| Synthetic patient profile corpus | 40,000 |
-| Patient profiles selected for model development | 10 |
-| Training patients | 8 |
-| Hold-out patients | 2 |
+| Synthetic patient profile corpus | 4,000 |
+| Patient profiles selected for model development | 1,000 |
+| Training patients | 800 |
+| Hold-out patients | 200 |
 
 The trial corpus contains multiple disease domains, with substantial oncology representation. Patient profiles include intentional missing fields and inconsistent units to simulate clinical data variability.
 
